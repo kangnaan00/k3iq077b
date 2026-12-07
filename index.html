@@ -40,12 +40,29 @@
 
   .num { font-variant-numeric: tabular-nums; }
   tfoot td { font-size: 11px; color: #aaa; padding: 10px 16px; background: #fafafa; }
+  .total-box { background: #111; color: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 28px; }
+  .total-item { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+  .total-label { font-size: 12px; color: #aaa; }
+  .total-amount { font-size: 28px; font-weight: 800; letter-spacing: -.01em; }
+  .total-breakdown { font-size: 12px; color: #aaa; }
+  .dot-ok { color: #4caf86; }
+  .dot-need { color: #ff6b4a; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>착한구두 동탄 캠페인</h1>
   <p class="sub">2026 · 단가 기준 · 조회수 기준일 2026-12-07</p>
+  <div class="total-box">
+    <div class="total-item">
+      <span class="total-label">총 견적</span>
+      <span class="total-amount">2,820,000원</span>
+    </div>
+    <div class="total-breakdown">
+      <span class="dot-ok">●</span> 확정 1,000,000원 &nbsp;·&nbsp;
+      <span class="dot-need">●</span> 확인필요 1,820,000원
+    </div>
+  </div>
 
   <div class="section-label label-confirmed">✅ 확정</div>
   <table>
