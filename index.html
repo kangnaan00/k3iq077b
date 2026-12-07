@@ -6,96 +6,133 @@
 <title>착한구두 동탄 캠페인</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; background: #f7f7f7; color: #222; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 16px 60px; }
-  h1 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
-  .sub { font-size: 13px; color: #888; margin-bottom: 24px; }
-  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 6px rgba(0,0,0,.08); }
+  body { font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; background: #f5f5f5; color: #222; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 36px 16px 80px; }
+  h1 { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+  .sub { font-size: 13px; color: #999; margin-bottom: 28px; }
+
+  .section-label { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 6px 12px; border-radius: 6px 6px 0 0; display: inline-block; margin-bottom: -1px; }
+  .label-confirmed { background: #1a7f3c; color: #fff; }
+  .label-pending { background: #d4380d; color: #fff; }
+
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 0 10px 10px 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.09); margin-bottom: 32px; }
   thead tr { background: #111; color: #fff; }
-  th { padding: 12px 14px; font-size: 12px; font-weight: 600; text-align: right; white-space: nowrap; }
+  th { padding: 13px 16px; font-size: 12px; font-weight: 600; text-align: right; white-space: nowrap; }
   th:first-child { text-align: left; }
-  td { padding: 11px 14px; font-size: 13px; text-align: right; border-top: 1px solid #f0f0f0; }
-  td:first-child { text-align: left; font-weight: 600; }
-  td a { color: #222; text-decoration: none; }
+  td { padding: 13px 16px; font-size: 14px; text-align: right; border-top: 1px solid #f0f0f0; }
+  td:first-child { text-align: left; }
+  td a { color: #222; text-decoration: none; font-weight: 600; }
   td a:hover { text-decoration: underline; }
   tr:hover td { background: #fafafa; }
-  .tag { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 4px; margin-left: 4px; vertical-align: middle; }
-  .tag-done { background: #e6f4ea; color: #2d7a3a; }
+
+  .confirmed-row { background: #f0faf3; }
+  .confirmed-row:hover td { background: #e8f7ec; }
+  .confirmed-row td { border-top-color: #d4edda; }
+
+  .pending-row { background: #fff8f6; }
+  .pending-row:hover td { background: #fff0eb; }
+  .pending-row td { border-top-color: #fde0d5; }
+
+  .badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 20px; margin-left: 6px; vertical-align: middle; white-space: nowrap; }
+  .badge-ok { background: #1a7f3c; color: #fff; }
+  .badge-prepay { background: #0070f3; color: #fff; margin-left: 4px; }
+  .badge-need { background: #d4380d; color: #fff; }
+
   .num { font-variant-numeric: tabular-nums; }
-  tfoot td { background: #f7f7f7; font-size: 12px; color: #888; padding: 10px 14px; }
-  tfoot td:first-child { text-align: left; }
-  .total-row td { font-weight: 700; background: #f2f2f2; border-top: 2px solid #ddd; }
+  tfoot td { font-size: 11px; color: #aaa; padding: 10px 16px; background: #fafafa; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>착한구두 동탄 캠페인</h1>
-  <p class="sub">착한구두 · 2026 · 단가 기준</p>
+  <p class="sub">2026 · 단가 기준 · 조회수 기준일 2026-12-07</p>
+
+  <div class="section-label label-confirmed">✅ 확정</div>
   <table>
     <thead>
       <tr>
         <th>계정</th>
         <th>단가</th>
         <th>CPV</th>
-        <th>평균조회수</th>
         <th>저장공유단가</th>
       </tr>
     </thead>
     <tbody>
-      <tr>
-        <td><a href="https://www.instagram.com/e.den_0.0" target="_blank">@e.den_0.0</a></td>
+      <tr class="confirmed-row">
+        <td>
+          <a href="https://www.instagram.com/e.den_0.0" target="_blank">@e.den_0.0</a>
+          <span class="badge badge-ok">확정</span>
+        </td>
         <td class="num">400,000</td>
         <td class="num">12.7</td>
-        <td class="num">31,564</td>
         <td class="num">1,163</td>
       </tr>
-      <tr>
-        <td><a href="https://www.instagram.com/baebulruh_robins" target="_blank">@baebulruh_robins</a><span class="tag tag-done">선입금</span></td>
+      <tr class="confirmed-row">
+        <td>
+          <a href="https://www.instagram.com/baebulruh_robins" target="_blank">@baebulruh_robins</a>
+          <span class="badge badge-ok">확정</span>
+          <span class="badge badge-prepay">선입금</span>
+        </td>
         <td class="num">600,000</td>
         <td class="num">11.3</td>
-        <td class="num">29,599</td>
         <td class="num">733</td>
-      </tr>
-      <tr>
-        <td><a href="https://www.instagram.com/hwaseong.eats" target="_blank">@hwaseong.eats</a></td>
-        <td class="num">220,000</td>
-        <td class="num">2.0</td>
-        <td class="num">109,333</td>
-        <td class="num">410</td>
-      </tr>
-      <tr>
-        <td><a href="https://www.instagram.com/dongtanhotplace" target="_blank">@dongtanhotplace</a></td>
-        <td class="num">650,000</td>
-        <td class="num">6.9</td>
-        <td class="num">94,500</td>
-        <td class="num">1,305</td>
-      </tr>
-      <tr>
-        <td><a href="https://www.instagram.com/zzin.foodie" target="_blank">@zzin.foodie</a></td>
-        <td class="num">250,000</td>
-        <td class="num">7.1</td>
-        <td class="num">35,125</td>
-        <td class="num">685</td>
-      </tr>
-      <tr>
-        <td><a href="https://www.instagram.com/dongtanfood" target="_blank">@dongtanfood</a></td>
-        <td class="num">700,000</td>
-        <td class="num">9.0</td>
-        <td class="num">77,750</td>
-        <td class="num">1,221</td>
-      </tr>
-      <tr class="total-row">
-        <td>합계 / 평균</td>
-        <td class="num">2,820,000</td>
-        <td class="num">8.2</td>
-        <td class="num">62,979</td>
-        <td class="num">—</td>
       </tr>
     </tbody>
     <tfoot>
+      <tr><td colspan="5">소계 1,000,000원</td></tr>
+    </tfoot>
+  </table>
+
+  <div class="section-label label-pending">⚠️ 대표님 확인 필요</div>
+  <table>
+    <thead>
       <tr>
-        <td colspan="5">CPV = 단가 ÷ 평균조회수 × 10,000 · 저장공유단가 = 단가 ÷ (평균저장 + 평균공유)</td>
+        <th>계정</th>
+        <th>단가</th>
+        <th>CPV</th>
+        <th>저장공유단가</th>
       </tr>
+    </thead>
+    <tbody>
+      <tr class="pending-row">
+        <td>
+          <a href="https://www.instagram.com/hwaseong.eats" target="_blank">@hwaseong.eats</a>
+          <span class="badge badge-need">확인필요</span>
+        </td>
+        <td class="num">220,000</td>
+        <td class="num">2.0</td>
+        <td class="num">410</td>
+      </tr>
+      <tr class="pending-row">
+        <td>
+          <a href="https://www.instagram.com/dongtanhotplace" target="_blank">@dongtanhotplace</a>
+          <span class="badge badge-need">확인필요</span>
+        </td>
+        <td class="num">650,000</td>
+        <td class="num">6.9</td>
+        <td class="num">1,305</td>
+      </tr>
+      <tr class="pending-row">
+        <td>
+          <a href="https://www.instagram.com/zzin.foodie" target="_blank">@zzin.foodie</a>
+          <span class="badge badge-need">확인필요</span>
+        </td>
+        <td class="num">250,000</td>
+        <td class="num">7.1</td>
+        <td class="num">685</td>
+      </tr>
+      <tr class="pending-row">
+        <td>
+          <a href="https://www.instagram.com/dongtanfood" target="_blank">@dongtanfood</a>
+          <span class="badge badge-need">확인필요</span>
+        </td>
+        <td class="num">700,000</td>
+        <td class="num">9.0</td>
+        <td class="num">1,221</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="5">소계 1,820,000원 · CPV = 단가 ÷ 평균조회수 × 10,000 · 저장공유단가 = 단가 ÷ (평균저장 + 평균공유)</td></tr>
     </tfoot>
   </table>
 </div>
